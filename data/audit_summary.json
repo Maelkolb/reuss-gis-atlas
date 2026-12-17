@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-12-17T23:49:59Z",
+  "total_units": 49,
+  "total_statements": 3525,
+  "total_events": 685,
+  "precision_counts": {
+    "district_level": 339,
+    "exact_place": 2605,
+    "territory_wide": 549,
+    "water_feature": 32,
+    "ev:territory_wide": 81,
+    "ev:exact_place": 566,
+    "ev:district_level": 33,
+    "ev:water_feature": 5
+  },
+  "geocode_rule_counts": {
+    "district_pattern": 255,
+    "alias_exact": 2539,
+    "territory_pattern": 451,
+    "territory_default": 98,
+    "phrase_token": 36,
+    "district_context": 41,
+    "subplace_match": 57,
+    "unlocated_gazetteer_entry": 43,
+    "part2_page_context": 5,
+    "ev:territory_pattern": 53,
+    "ev:alias_exact": 552,
+    "ev:district_pattern": 23,
+    "ev:phrase_token": 5,
+    "ev:district_context": 4,
+    "ev:territory_default": 28,
+    "ev:unlocated_gazetteer_entry": 6,
+    "ev:subplace_match": 13,
+    "ev:part2_page_context": 1
+  },
+  "quote_check_statements": {
+    "exact_on_page": 3322,
+    "missing": 50,
+    "prefix": 137,
+    "normalised_on_page": 16
+  },
+  "quote_check_events": {
+    "exact_on_page": 656,
+    "normalised_on_page": 2,
+    "prefix": 17,
+    "missing": 10
+  },
+  "layer_counts": {
+    "flora_vegetation": 39,
+    "forestry_timber": 60,
+    "agriculture_crops": 117,
+    "fauna_wildlife": 54,
+    "industry_mills_trade": 283,
+    "state_jurisdiction": 402,
+    "health_church_school": 428,
+    "monument_antiquity": 167,
+    "housing_dress_diet": 116,
+    "relief_geology": 261,
+    "dialect_custom_folklore": 222,
+    "hydrology_waters": 127,
+    "demography_settlement": 438,
+    "mining_quarrying": 172,
+    "land_use_cover": 184,
+    "climate_weather": 82,
+    "livestock_pastoral": 148,
+    "historical_event": 910
+  },
+  "bundle_json_kb": 3324.0,
+  "bundle_js_kb": 3324.1,
+  "geocoded_statements": 2637,
+  "geocoded_events": 571,
+  "exact_quote_rate": 0.9492
+}

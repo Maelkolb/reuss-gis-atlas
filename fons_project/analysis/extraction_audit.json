@@ -1,0 +1,72 @@
+{
+  "units_filter": "ALL",
+  "statements": 3525,
+  "events": 685,
+  "quote_check_statements": {
+    "exact_on_page": 3322,
+    "missing": 50,
+    "prefix": 137,
+    "normalised_on_page": 16
+  },
+  "quote_check_events": {
+    "exact_on_page": 656,
+    "normalised_on_page": 2,
+    "prefix": 17,
+    "missing": 10
+  },
+  "exact_or_normalised_rate_pct": 94.7,
+  "page_in_segment_pct": 97.79,
+  "place_text_fill_pct": 99.52,
+  "landestheil_fill_pct": 96.43,
+  "part2_place_text_fill_pct": 100.0,
+  "part2_landestheil_fill_pct": 100.0,
+  "with_species": 328,
+  "categories": {
+    "demography_settlement": 438,
+    "health_church_school": 428,
+    "state_jurisdiction": 402,
+    "industry_mills_trade": 283,
+    "relief_geology": 261,
+    "historical_event": 225,
+    "dialect_custom_folklore": 222,
+    "land_use_cover": 184,
+    "mining_quarrying": 172,
+    "monument_antiquity": 167,
+    "livestock_pastoral": 148,
+    "hydrology_waters": 127,
+    "agriculture_crops": 117,
+    "housing_dress_diet": 116,
+    "climate_weather": 82,
+    "forestry_timber": 60,
+    "fauna_wildlife": 54,
+    "flora_vegetation": 39
+  },
+  "invalid_categories": {},
+  "statuses": {
+    "observed": 1899,
+    "historical": 1210,
+    "declining_extinct": 254,
+    "assessed": 110,
+    "expanding_new": 51,
+    "unknown": 1
+  },
+  "invalid_statuses": {},
+  "landestheil_breakdown": {
+    "Gera": 1129,
+    "Schleiz": 894,
+    "Lobenstein-Ebersdorf": 846,
+    "Fürstenthum": 530,
+    "": 126
+  },
+  "cumulative_api": {
+    "calls": 196,
+    "input_tokens": 4970158,
+    "output_tokens": 910487,
+    "cost_usd": 7.1419
+  },
+  "reconciliation": {
+    "statement_pages_realigned": 0,
+    "event_pages_realigned": 0,
+    "landestheil_normalized": 0
+  }
+}

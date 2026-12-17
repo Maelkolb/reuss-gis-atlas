@@ -1,0 +1,146 @@
+{
+  "reichenbach": {
+    "lat": 50.94619,
+    "lon": 12.08474,
+    "osm_type": "node",
+    "osm_id": 283051000,
+    "display_name": "Reichenbach, Gera, Thüringen, 07554, Deutschland",
+    "query": "Reichenbach, Gera, Thüringen",
+    "source": "OSM Nominatim (node/283051000)"
+  },
+  "cuba": {
+    "lat": 50.88545,
+    "lon": 12.06598,
+    "osm_type": "way",
+    "osm_id": 496101739,
+    "display_name": "Cubabrücke, Schellingstraße, Ostviertel, Ernsee, Gera, Thüringen, 07548, Deutschland",
+    "query": "Cuba, Gera",
+    "source": "OSM Nominatim (way/496101739)"
+  },
+  "roschitz": {
+    "lat": 50.9078,
+    "lon": 12.08321,
+    "osm_type": "node",
+    "osm_id": 4946363239,
+    "display_name": "Roschütz, Hain, Gera, Thüringen, 07552, Deutschland",
+    "query": "Roschütz, Gera, Thüringen",
+    "source": "OSM Nominatim (node/4946363239)"
+  },
+  "pforten": {
+    "lat": 50.85826,
+    "lon": 12.09036,
+    "osm_type": "node",
+    "osm_id": 509361185,
+    "display_name": "Pforten, Collis, Gera, Thüringen, 07551, Deutschland",
+    "query": "Pforten, Gera, Thüringen",
+    "source": "OSM Nominatim (node/509361185)"
+  },
+  "duerrenberg": {
+    "lat": 50.91713,
+    "lon": 12.0109,
+    "osm_type": "way",
+    "osm_id": 27041641,
+    "display_name": "Dürrenberg, Hartmannsdorf, Dürrenberg, Bad Köstritz, Greiz, Thüringen, 07586, Deutschland",
+    "query": "Dürrenberg, Hartmannsdorf, Thüringen",
+    "source": "OSM Nominatim (way/27041641)"
+  },
+  "koestritzer-bahnhof": {
+    "lat": 50.93168,
+    "lon": 12.02891,
+    "osm_type": "way",
+    "osm_id": 304144523,
+    "display_name": "Bahnhof, Am Bahnhof, Heinrichshall, Dürrenberg, Bad Köstritz, Greiz, Thüringen, 07586, Deutschland",
+    "query": "Bahnhof Bad Köstritz",
+    "source": "OSM Nominatim (way/304144523)"
+  },
+  "heinrichshall": {
+    "lat": 50.92967,
+    "lon": 12.03857,
+    "osm_type": "node",
+    "osm_id": 2174736628,
+    "display_name": "Heinrichshall, Dürrenberg, Bad Köstritz, Greiz, Thüringen, 07586, Deutschland",
+    "query": "Heinrichshall, Bad Köstritz",
+    "source": "OSM Nominatim (node/2174736628)"
+  },
+  "chemische-fabrik": {
+    "lat": 50.92866,
+    "lon": 12.03894,
+    "osm_type": "way",
+    "osm_id": 28424066,
+    "display_name": "Chemiewerk, Heinrichshall, Dürrenberg, Bad Köstritz, Greiz, Thüringen, 07586, Deutschland",
+    "query": "Chemiewerk Bad Köstritz",
+    "source": "OSM Nominatim (way/28424066)"
+  },
+  "culm": {
+    "lat": 50.92162,
+    "lon": 12.15606,
+    "osm_type": "node",
+    "osm_id": 7061724388,
+    "display_name": "Brahmenau, Culm, ehem. Gera-Meuselwitz-Wuitzer Eisenbahn, Waaswitz, Zschippach, Brahmenau, Am Brahmetal, Greiz, Thüringen, 07554, Deutschland",
+    "query": "Culm, Brahmenau, Thüringen",
+    "source": "OSM Nominatim (node/7061724388)"
+  },
+  "kleinfalke": {
+    "lat": 50.81199,
+    "lon": 12.13192,
+    "osm_type": "node",
+    "osm_id": 282213354,
+    "display_name": "Kleinfalke, Gera, Thüringen, 07551, Deutschland",
+    "query": "Kleinfalke, Gera, Thüringen",
+    "source": "OSM Nominatim (node/282213354)"
+  },
+  "schloss-reichenfels": {
+    "lat": 50.70719,
+    "lon": 12.03888,
+    "osm_type": "node",
+    "osm_id": 241769833,
+    "display_name": "Burgruine Reichenfels, Reichenfels, Brückla, Hohenleuben, Langenwetzendorf, Greiz, Thüringen, 07958, Deutschland",
+    "query": "Burg Reichenfels, Hohenleuben",
+    "source": "OSM Nominatim (node/241769833)"
+  },
+  "neuaergerniss": {
+    "lat": 50.65876,
+    "lon": 12.05577,
+    "osm_type": "node",
+    "osm_id": 197921926,
+    "display_name": "Neuärgerniß, Langenwetzendorf, Greiz, Thüringen, 07957, Deutschland",
+    "query": "Neuärgerniß, Langenwetzendorf, Thüringen",
+    "source": "OSM Nominatim (node/197921926)"
+  },
+  "niederboehmsdorf": {
+    "lat": 50.66427,
+    "lon": 12.02398,
+    "osm_type": "node",
+    "osm_id": 206351421,
+    "display_name": "Niederböhmersdorf, Zeulenroda-Triebes, Greiz, Thüringen, 07937, Deutschland",
+    "query": "Niederböhmersdorf, Zeulenroda-Triebes",
+    "source": "OSM Nominatim (node/206351421)"
+  },
+  "roedel": {
+    "lat": 50.96185,
+    "lon": 12.12256,
+    "osm_type": "way",
+    "osm_id": 1042923712,
+    "display_name": "Naturschutzgebiet Rödel, Cretzschwitz, Gera, Thüringen, Deutschland",
+    "query": "Rödel, Kleinaga, Gera",
+    "source": "OSM Nominatim (way/1042923712)"
+  },
+  "wuestenheinersdorf": {
+    "lat": 50.47202,
+    "lon": 11.57703,
+    "osm_type": "relation",
+    "osm_id": 3516009,
+    "display_name": "Heinersdorf, Wurzbach, Saale-Orla-Kreis, Thüringen, Deutschland",
+    "query": "Heinersdorf, Wurzbach",
+    "source": "OSM Nominatim (relation/3516009)"
+  },
+  "triemsdorf": {
+    "lat": 50.62175,
+    "lon": 11.82984,
+    "osm_type": "node",
+    "osm_id": 1502918174,
+    "display_name": "Triemsdorf, Oettersdorf, Seenplatte, Saale-Orla-Kreis, Thüringen, 07907, Deutschland",
+    "query": "Triemsdorf, Thüringen",
+    "source": "OSM Nominatim (node/1502918174)"
+  }
+}

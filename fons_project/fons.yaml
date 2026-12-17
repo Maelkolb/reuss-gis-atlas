@@ -1,0 +1,17 @@
+name: reuss-1870-landeskunde
+title: Reuss 1870 Brückner Landeskunde (Text-Only Fons Extraction)
+domain: reuss_landeskunde
+paths:
+  units: units
+  runs: runs
+  package: package
+  analysis: analysis
+models:
+  model: gemini-3.8-flash
+  recheck_model: gemini-3.8-flash
+  thinking_level: low
+  max_output_tokens: 65536
+  workers: 6
+  retries: 3
+  cache_dir: cache/llm
+  max_usd: 18.0

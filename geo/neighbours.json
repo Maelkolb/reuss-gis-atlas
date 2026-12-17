@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Sachsen-Weimar",
+    "lat": 50.745,
+    "lon": 11.79
+  },
+  {
+    "name": "Sachsen-Altenburg",
+    "lat": 50.935,
+    "lon": 11.835
+  },
+  {
+    "name": "Preußen",
+    "lat": 51.02,
+    "lon": 12.165
+  },
+  {
+    "name": "Reuß ä. L.",
+    "lat": 50.625,
+    "lon": 12.145
+  },
+  {
+    "name": "Sachsen-Meiningen",
+    "lat": 50.56,
+    "lon": 11.455
+  },
+  {
+    "name": "Königreich Sachsen",
+    "lat": 50.505,
+    "lon": 12.055
+  },
+  {
+    "name": "Königreich Bayern",
+    "lat": 50.32,
+    "lon": 11.615
+  }
+]

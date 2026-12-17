@@ -1,0 +1,312 @@
+{
+ "name": "reuss-1870-landeskunde",
+ "title": "Reuss 1870 Brückner Landeskunde (Text-Only Fons Extraction)",
+ "version": "0.1.0",
+ "created": "2026-12-18",
+ "domain": "reuss_landeskunde",
+ "description": "Two-layer cited archival dataset (Reuss 1870 Historical Geography, Ecology & Topography (Brückner)).",
+ "resources": [
+  {
+   "name": "units",
+   "path": "data/units.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Document units with specification summaries",
+   "count_of_rows": 49,
+   "schema": {
+    "fields": [
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Document unit identifier"
+     },
+     {
+      "name": "heft",
+      "type": "string"
+     },
+     {
+      "name": "nr",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "summary",
+      "type": "string"
+     },
+     {
+      "name": "default_profile",
+      "type": "string"
+     },
+     {
+      "name": "pages",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "pages",
+   "path": "data/pages.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Pages per unit with image references",
+   "count_of_rows": 856,
+   "schema": {
+    "fields": [
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Document unit identifier"
+     },
+     {
+      "name": "position",
+      "type": "integer",
+      "description": "Page position inside the unit"
+     },
+     {
+      "name": "page_id",
+      "type": "string",
+      "description": "Archival page identifier"
+     },
+     {
+      "name": "volume",
+      "type": "string"
+     },
+     {
+      "name": "page_number",
+      "type": "integer"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "image_source",
+      "type": "string"
+     },
+     {
+      "name": "image",
+      "type": "string"
+     },
+     {
+      "name": "image_size",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "text_pages",
+   "path": "data/text_pages.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Text pages: HTR transcript and scan-proofread text",
+   "count_of_rows": 830,
+   "schema": {
+    "fields": [
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Document unit identifier"
+     },
+     {
+      "name": "position",
+      "type": "integer",
+      "description": "Page position inside the unit"
+     },
+     {
+      "name": "page_id",
+      "type": "string",
+      "description": "Archival page identifier"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "page_quality",
+      "type": "string"
+     },
+     {
+      "name": "n_corrections",
+      "type": "integer"
+     },
+     {
+      "name": "n_applied",
+      "type": "integer"
+     },
+     {
+      "name": "transcript",
+      "type": "string"
+     },
+     {
+      "name": "corrected_text",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "text_statements",
+   "path": "data/text_statements.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Atomic domain statements with verbatim quotes",
+   "count_of_rows": 3525,
+   "schema": {
+    "fields": [
+     {
+      "name": "category",
+      "type": "string"
+     },
+     {
+      "name": "subject",
+      "type": "string"
+     },
+     {
+      "name": "subject_en",
+      "type": "string"
+     },
+     {
+      "name": "attribute",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string",
+      "description": "Normalised numeric value in original unit"
+     },
+     {
+      "name": "species",
+      "type": "string"
+     },
+     {
+      "name": "place_text",
+      "type": "string"
+     },
+     {
+      "name": "landestheil",
+      "type": "string"
+     },
+     {
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string",
+      "description": "Verbatim quote evidence from proofread text"
+     },
+     {
+      "name": "page",
+      "type": "string"
+     },
+     {
+      "name": "confidence",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Document unit identifier"
+     },
+     {
+      "name": "segment",
+      "type": "string"
+     },
+     {
+      "name": "page_in_segment",
+      "type": "boolean"
+     },
+     {
+      "name": "quote_check",
+      "type": "string",
+      "description": "Verification status of quote in proofread document"
+     },
+     {
+      "name": "time_text",
+      "type": "string"
+     },
+     {
+      "name": "time_edtf",
+      "type": "string"
+     },
+     {
+      "name": "value_unit",
+      "type": "string"
+     },
+     {
+      "name": "note",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "text_events",
+   "path": "data/text_events.csv",
+   "format": "csv",
+   "encoding": "utf-8",
+   "description": "Dated disturbance or milestone events",
+   "count_of_rows": 685,
+   "schema": {
+    "fields": [
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Document unit identifier"
+     },
+     {
+      "name": "segment",
+      "type": "string"
+     },
+     {
+      "name": "type",
+      "type": "string"
+     },
+     {
+      "name": "date_text",
+      "type": "string"
+     },
+     {
+      "name": "date_edtf",
+      "type": "string"
+     },
+     {
+      "name": "place_text",
+      "type": "string"
+     },
+     {
+      "name": "landestheil",
+      "type": "string"
+     },
+     {
+      "name": "extent",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string",
+      "description": "Verbatim quote evidence from proofread text"
+     },
+     {
+      "name": "page",
+      "type": "string"
+     },
+     {
+      "name": "quote_check",
+      "type": "string",
+      "description": "Verification status of quote in proofread document"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+Dual Licence — Code (MIT) and Data (CC BY 4.0)
+
+======================================================================
+1. Code and Software — MIT Licence
+======================================================================
+
+Applies to all source code, scripts, HTML, CSS, and JavaScript in this
+repository (`scripts/`, `site/` excluding `site/data/` and `site/vendor/`,
+`tools/`).
+
+Copyright (c) 2026 Maelkolb
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+2. Data, Ontology, and Geographic Derivatives — CC BY 4.0
+======================================================================
+
+Applies to the custom `reuss_landeskunde` domain pack (`fons_project/domains/`),
+the Frictionless Data Package (`fons_project/package/`), audit summaries
+(`fons_project/analysis/`, `data/audit_summary.json`), compiled GIS bundles
+(`data/gis_bundle.json`, `site/data/gis_bundle.js`), thematic GeoJSON layers
+(`site/data/layers/*.geojson`), and gazetteer derivatives (`geo/`).
+
+Licensed under the Creative Commons Attribution 4.0 International Licence
+(CC BY 4.0). To view a copy of this licence, visit
+https://creativecommons.org/licenses/by/4.0/.
+
+======================================================================
+3. Third-Party Sources and Vendored Assets
+======================================================================
+
+- Source text: Georg Brückner, *Volks- und Landeskunde des Fürstenthums
+  Reuß j. L.* (Gera: Köhler, 1870), public domain, transcribed in the
+  Thuringia Digital Edition (https://maelkolb.github.io/Thuringia-digital-edition/,
+  CC BY 4.0).
+- Gazetteer and geographic reference data: GeoNames (CC BY 4.0), Wikidata
+  (CC0), OpenStreetMap contributors (ODbL 1.0), and Terrarium elevation tiles
+  (public domain / AWS Open Data Registry).
+- Optional online basemap tiles: TopPlusOpen Grey, Bundesamt für Kartographie
+  und Geodäsie (BKG), Datenlizenz Deutschland – Namensnennung – Version 2.0
+  (dl-de/by-2-0).
+- Vendored software and fonts in `site/vendor/`: Leaflet 1.9.4 (BSD-2-Clause);
+  Source Serif 4, Source Sans 3, and IBM Plex Mono (SIL Open Font Licence 1.1).

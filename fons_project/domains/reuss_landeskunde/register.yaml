@@ -1,0 +1,130 @@
+- term: Wüstung
+  en: deserted village
+  category: demography_settlement
+  gloss: Abandoned medieval or early modern settlement site still remembered in field names or chronicles.
+  pattern: '\bWüstung(?:en)?\b'
+- term: Rittergut
+  en: knightly estate / manor
+  category: land_use_cover
+  gloss: Privileged noble landed estate with manorial farm and historical jurisdiction.
+  pattern: '\bRitterg[uü]t(?:e|es|er|ern)?\b'
+- term: Kammergut
+  en: princely domain estate
+  category: land_use_cover
+  gloss: Princely demesne farm managed for the Reuss sovereign chamber.
+  pattern: '\bKammerg[uü]t(?:e|es|er|ern)?\b'
+- term: Dreifelderwirthschaft
+  en: three-field rotation
+  category: agriculture_crops
+  gloss: Traditional winter-grain, summer-grain, and fallow/clover-crop arable rotation.
+  pattern: '\bDreifelderwirthschaft\b'
+- term: Separation
+  en: enclosure and land consolidation
+  category: land_use_cover
+  gloss: 19th-century consolidation of scattered strips and abolition of common grazing rights.
+  pattern: '\b(?:Separation|Gemeinheitstheilung|Zusammenlegung)\b'
+- term: Flößerei
+  en: timber rafting
+  category: forestry_timber
+  gloss: Floating felled logs down the Saale, Loquitz, Sormitz, or Elster to downstream markets.
+  pattern: '\bFlöß(?:erei|e|wesen|holz|bach)\w*\b'
+- term: Teichwirthschaft
+  en: fishpond farming
+  category: livestock_pastoral
+  gloss: Managed carp and fish pond cultivation, especially on the Schleiz/Plothen plateau.
+  pattern: '\bTeich(?:wirthschaft|e|en|fischerei|bau)\b'
+- term: Flußperlmuschel
+  en: freshwater pearl mussel
+  category: fauna_wildlife
+  gloss: Margaritifera margaritifera historically harvested for pearls in the Weiße Elster and tributaries.
+  pattern: '\b(?:Fluß)?[Pp]erlmuschel\w*|\bPerlenfischerei\b'
+- term: Schieferbruch
+  en: slate quarry
+  category: mining_quarrying
+  gloss: Roofing and writing slate quarries of the Thuringian-Franconian Slate Mountains (Oberland).
+  pattern: '\bSchieferbr[uü]ch(?:e|en|es)?\b'
+- term: Hammerwerk
+  en: iron hammer mill / forge
+  category: mining_quarrying
+  gloss: Water-powered iron forge and smelting works along Oberland streams.
+  pattern: '\bHammerwerk(?:e|en|es)?\b|\bEisenhammer\b'
+- term: Grauwacke
+  en: greywacke
+  category: relief_geology
+  gloss: Palaeozoic sandstone/siltstone bedrock characteristic of the Vogtland and Frankenwald uplands.
+  pattern: '\bGrauwacke\w*\b'
+- term: Zechstein
+  en: Zechstein (Permian limestone/dolomite)
+  category: relief_geology
+  gloss: Permian marine carbonate formation framing the Gera basin and Unterland.
+  pattern: '\bZechstein\w*\b'
+- term: Thonschiefer
+  en: clay slate / argillaceous schist
+  category: relief_geology
+  gloss: Devonian/Culm slate bedrock dominating the Reuss Oberland.
+  pattern: '\bThonschiefer\w*\b'
+- term: Weinbau
+  en: viticulture
+  category: agriculture_crops
+  gloss: Historical grape cultivation on Elster valley slopes, largely abandoned by 1870.
+  pattern: '\bWein(?:bau|berg|berge|bergen|gärten)\b'
+- term: Fichte
+  en: Norway spruce (Picea abies)
+  category: forestry_timber
+  gloss: Dominant coniferous timber tree of the Oberland and Schleiz plateau.
+  pattern: '\bFichte(?:n|nwald|nbest[aä]nde)?\b'
+- term: Buche
+  en: European beech (Fagus sylvatica)
+  category: forestry_timber
+  gloss: Broadleaf forest tree found on richer slopes and Unterland/Zechstein soils.
+  pattern: '\b(?:Roth)?[Bb]uche(?:n|nwald)?\b'
+- term: Lachs
+  en: Atlantic salmon (Salmo salar)
+  category: fauna_wildlife
+  gloss: Anadromous fish formerly ascending the Saale and Elster.
+  pattern: '\bLachs(?:e|fang|fänge)?\b'
+- term: Forelle
+  en: brown trout (Salmo trutta)
+  category: fauna_wildlife
+  gloss: Cold-water stream fish characteristic of Oberland brooks.
+  pattern: '\bForelle(?:n|nbach|nbäche)?\b'
+- term: Wolf
+  en: grey wolf (Canis lupus)
+  category: fauna_wildlife
+  gloss: Large predator historically present in Reuss forests, extirpated before 1870.
+  pattern: '\bW[oö]lf(?:e|en|es|sgrube)?\b'
+- term: Biber
+  en: Eurasian beaver (Castor fiber)
+  category: fauna_wildlife
+  gloss: Extinct semi-aquatic mammal attested in historical records and toponyms.
+  pattern: '\bBiber\w*\b'
+- term: Landestheil
+  en: territorial district (Landestheil)
+  category: state_jurisdiction
+  gloss: One of the three historical constituent parts of Reuss j. L. (Gera, Schleiz, Lobenstein-Ebersdorf).
+  pattern: '\bLandestheil(?:e|en|es|s)?\b'
+- term: Voigt
+  en: imperial advocate (Vogt)
+  category: state_jurisdiction
+  gloss: Medieval imperial advocates of Weida, Gera, and Plauen, ancestors of the House of Reuss.
+  pattern: '\bV[oö]igt(?:e|en|es|s|ei|land)\w*\b'
+- term: Kirmes
+  en: parish fair / festival
+  category: dialect_custom_folklore
+  gloss: Annual village church-consecration feast and folk festival.
+  pattern: '\bKirm(?:es|se|eß)\b'
+- term: Decimalfuß
+  en: Prussian decimal foot (0.3766 m)
+  category: relief_geology
+  gloss: Surveying unit (1/10 Prussian Ruthe) used in Brückner's altitude measurements.
+  pattern: '\b(?:Decimal|Werk)?[Ff]uß\b'
+- term: Klafter
+  en: cord of firewood (~3.34 rm)
+  category: forestry_timber
+  gloss: Stacked timber volume measure used in forestry statistics.
+  pattern: '\bKlafter(?:n)?\b'
+- term: Scheffel
+  en: bushel / seed-area unit
+  category: agriculture_crops
+  gloss: Grain volume and corresponding arable sowing-area measure.
+  pattern: '\bScheffel(?:n)?\b'

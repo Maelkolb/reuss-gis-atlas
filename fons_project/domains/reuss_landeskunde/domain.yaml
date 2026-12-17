@@ -1,0 +1,187 @@
+name: reuss_landeskunde
+title: Reuss 1870 Historical Geography, Ecology & Topography (Brückner)
+extends: generic
+description: >
+  Custom domain pack for Georg Brückner's 1870 Landes- und Volkskunde des
+  Fürstenthums Reuß j. L. (Part I: general geography, nature, ethnography,
+  economy, state, history; Part II: Ortskunde topography across Gera, Schleiz,
+  and Lobenstein-Ebersdorf). Covers 5 thematic realms, 18 statement categories,
+  6 epistemic statuses, historical Reuss/Prussian metrology, and dated events.
+
+prompt_context:
+  role_description: >
+    historical geographer, historical ecologist, and 19th-century German
+    archival scholar specialising in Thuringian and Vogtland Landeskunde
+  corpus_framing: >
+    Georg Brückner's 1870 "Landes- und Volkskunde des Fürstenthums Reuß j. L."
+    (verified text-only digital edition of Part I Allgemeine Landeskunde,
+    Part II Ortskunde, and Zusätze und Berichtigungen)
+  extraction_focus: >
+    georeferenceable thematic facts across five realms:
+    (1) Nature & Ecology — relief/elevation/geology/soils, rivers/streams/ponds/springs/floods,
+        climate/temperature/precipitation/phenology, flora/vegetation/habitats, fauna/wildlife/fish/extinct species;
+    (2) Land Use & Agriculture — land cover/Flur/meadows/commons/Separation, arable crops/rotations/orchards/yields,
+        livestock/sheep/cattle/dairying/fishponds, forestry/tree species/timber rafting (Flößerei)/forest extent;
+    (3) Mining & Industry — mining/ores/quarries/slate/lime/ironworks/forges, mills/textiles/crafts/factories/trade/railways/roads;
+    (4) Society & Culture — demography/population/houses/settlement types/Wüstungen, housing/architecture/dress/diet,
+        dialect/customs/festivals/folklore/legends, diseases/folk medicine/churches/parishes/schools/poor relief;
+    (5) History & State — territorial divisions/jurisdiction/fiefs/offices/boundaries, dated historical events
+        (wars, fires, floods, plagues, charters, partitions), castles/ruins/antiquities/archaeological finds/monuments
+
+keys:
+  hierarchy:
+    - landestheil
+    - locality
+  extra:
+    - unit
+    - other
+  entity_key_fields:
+    - landestheil
+  entity_label: locality
+  entity_join_separator: "|"
+  alias_maps:
+    landestheil:
+      gera: Gera
+      landestheil gera: Gera
+      landrathsamtsbezirk gera: Gera
+      unterland: Gera
+      schleiz: Schleiz
+      landestheil schleiz: Schleiz
+      wisentaland: Schleiz
+      pflege reichenfels: Schleiz
+      lobenstein-ebersdorf: Lobenstein-Ebersdorf
+      lobenstein: Lobenstein-Ebersdorf
+      ebersdorf: Lobenstein-Ebersdorf
+      landestheil lobenstein-ebersdorf: Lobenstein-Ebersdorf
+      oberland: Lobenstein-Ebersdorf
+      fürstenthum: Fürstenthum
+      fürstenthum reuß j. l.: Fürstenthum
+      gesammtland: Fürstenthum
+
+units:
+  families:
+    length: [fuß, fuss, preuß. fuß, decimalfuß, dec.-fuß, ruthe, lachter, zoll, meile, stunde, m, meter, km]
+    area: [acker, morgen, quadratmeile, "☐m", "☐m.", qm, scheffel aussaat, ha, hektar, km2]
+    volume: [scheffel, klafter, malter, metze, eimer, maß, mass, cbm, m3, l, liter]
+    mass: [centner, ctr, pfund, pfd, loth, fuder, kg, t]
+    temperature: ["°r", "° r", grad r, reaumur, réaumur, "°c"]
+    money: [thaler, thlr, rthlr, sgr, silbergroschen, pf, pfennig, fl, gulden, gr, groschen]
+  conversions:
+    fuß:
+      target: m
+      factor: 0.37662
+      note: "Brückner 1870 preuß. Decimalfuß (1.2 preuß. Werkfuß = 0.37662 m) in altitude lists"
+    fuss:
+      target: m
+      factor: 0.37662
+      note: "Brückner 1870 preuß. Decimalfuß"
+    decimalfuß:
+      target: m
+      factor: 0.37662
+      note: "Preußischer Decimalfuß (1/10 Ruthe = 0.37662 m)"
+    preuß. fuß:
+      target: m
+      factor: 0.31385
+      note: "Preußischer Werkfuß (Duodecimalfuß = 0.31385 m)"
+    quadratmeile:
+      target: km2
+      factor: 55.0629
+      note: "Geographische Quadratmeile (~55.06 km²)"
+    "☐m":
+      target: km2
+      factor: 55.0629
+      note: "Geographische Quadratmeile (~55.06 km²)"
+    "°r":
+      target: "°C"
+      factor: 1.25
+      note: "Réaumur to Celsius (°C = °R * 1.25)"
+    réaumur:
+      target: "°C"
+      factor: 1.25
+      note: "Réaumur to Celsius (°C = °R * 1.25)"
+    acker:
+      target: ha
+      factor: 0.5534
+      note: "Sächsischer Acker (~0.5534 ha; local Reuss Acker varied ~0.27-0.55 ha)"
+    morgen:
+      target: ha
+      factor: 0.2553
+      note: "Preußischer Morgen (~0.2553 ha)"
+    klafter:
+      target: rm
+      factor: 3.339
+      note: "Preußische/sächsische Holzklafter (~3.34 Raummeter)"
+    centner:
+      target: kg
+      factor: 50.0
+      note: "Zollcentner (1858+ = 50 kg)"
+    lachter:
+      target: m
+      factor: 2.0924
+      note: "Preußisches Lachter (~2.092 m)"
+  currency_bases:
+    thaler: 30
+    thlr: 30
+    rthlr: 30
+    fl: 60
+  minor_unit_modes:
+    - digits
+    - base100
+    - base60
+    - currency
+
+statements:
+  categories:
+    # Realm 1: nature (Natur & Ökologie)
+    - relief_geology
+    - hydrology_waters
+    - climate_weather
+    - flora_vegetation
+    - fauna_wildlife
+    # Realm 2: landuse (Landnutzung & Landwirtschaft)
+    - land_use_cover
+    - agriculture_crops
+    - livestock_pastoral
+    - forestry_timber
+    # Realm 3: economy (Gewerbe & Bergbau)
+    - mining_quarrying
+    - industry_mills_trade
+    # Realm 4: society (Gesellschaft & Kultur)
+    - demography_settlement
+    - housing_dress_diet
+    - dialect_custom_folklore
+    - health_church_school
+    # Realm 5: history (Geschichte & Staat)
+    - state_jurisdiction
+    - historical_event
+    - monument_antiquity
+  category_aliases: {}
+  statuses:
+    - observed
+    - historical
+    - declining_extinct
+    - expanding_new
+    - assessed
+    - unknown
+  event_types:
+    - war_battle
+    - fire
+    - flood_storm
+    - epidemic_famine
+    - foundation_charter
+    - dynastic_territorial
+    - economic_infrastructure
+    - other
+
+forensics:
+  non_additive_variables:
+    - elevation
+    - temperature
+    - share
+    - percent
+    - density
+    - ratio
+    - mean
+    - rate
+  digit_heaping_threshold: 0.30
+  digit_rounding_threshold: 0.60

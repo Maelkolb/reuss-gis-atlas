@@ -1,0 +1,14 @@
+.env
+**/.env
+cache/
+**/cache/
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+node_modules/
+shots/
+*.log
+fons_project/runs/main/text/
+fons_project/runs/main/derived/text_pages.jsonl
+fons_project/units/
